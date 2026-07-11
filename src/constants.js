@@ -1,0 +1,1 @@
+export const DB_NAME = "videotube"  //This is just that we are giving the name to our database
